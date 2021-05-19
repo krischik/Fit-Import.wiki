@@ -1,3 +1,7 @@
+Moved to [SourceForge](https://sourceforge.net/projects/fit-import/)
+
+![Moved and Archived](https://repository-images.githubusercontent.com/31208484/6c58e800-0d76-11eb-9d04-92456b4b7510)
+
 # Fit-Import
 
 Import CVS files from [Withings][1] and [Kettler][2] into [Google Fit][3].
